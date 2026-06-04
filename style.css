@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color:#f8f9fa;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:white;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.signup-btn{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Banner */
+
+.banner{
+    height:500px;
+
+    background-image:url("https://cdn.pixabay.com/photo/2020/08/19/00/13/sea-5499649_1280.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.banner-content h1{
+    color:white;
+    font-size:50px;
+    width:800px;
+    margin-bottom:25px;
+}
+
+.email-box{
+    display:flex;
+    justify-content:center;
+}
+
+.email-box input{
+    width:450px;
+    padding:15px;
+    border:none;
+    border-radius:5px 0 0 5px;
+    font-size:16px;
+}
+
+.email-box button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:0 5px 5px 0;
+    cursor:pointer;
+}
+
+/* Features */
+
+.features{
+    display:flex;
+    justify-content:space-around;
+    padding:80px 40px;
+    background:white;
+}
+
+.feature{
+    width:300px;
+    text-align:center;
+}
+
+.feature i{
+    font-size:65px;
+    color:#0d6efd;
+    display:block;
+    margin-bottom:20px;
+}
+
+.feature h2{
+    margin-bottom:15px;
+}
+
+.feature p{
+    color:#666;
+    line-height:1.6;
+}
